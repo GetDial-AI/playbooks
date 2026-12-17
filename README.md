@@ -57,8 +57,8 @@ Dial contact.
 
 | Playbook | Language | What it shows |
 |---|---|---|
-| [`migrate-to-dial/from-twilio/node`](./migrate-to-dial/from-twilio/node) | Node.js | Read-only inventory of a Twilio account — numbers and capabilities, how they're wired, SMS/call volume, 10DLC registrations — as one JSON file and one spreadsheet-ready CSV |
-| [`migrate-to-dial/from-vonage/node`](./migrate-to-dial/from-vonage/node) | Node.js | Read-only inventory of a Vonage API account — numbers and features, the applications routing them, subaccounts, and opt-in SMS/call volume — in the same two files |
+| [`migrate-to-dial/from-twilio/node`](./migrate-to-dial/from-twilio/node) | Node.js | Read-only inventory of a Twilio account — numbers, usage of every product, 10DLC registrations and business details, SIP trunks, and all subaccounts — as one spreadsheet-ready CSV |
+| [`migrate-to-dial/from-vonage/node`](./migrate-to-dial/from-vonage/node) | Node.js | Read-only inventory of a Vonage API account — numbers and features, the applications routing them, subaccounts, and opt-in SMS/call volume — as one JSON file and one spreadsheet-ready CSV |
 
 These share a shape on purpose: same flags, same two output files, same stacked-CSV layout, so
 the output reads the same whichever provider it came from. A new provider is a new
