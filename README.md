@@ -72,7 +72,7 @@ Each directory is standalone, with its own README and setup steps. The general s
 2. Copy `.env.example` to `.env` and add your Dial API key (`sk_live_...`).
 3. Follow that playbook's README to install dependencies and run.
 
-Don't have a key yet? Sign up at [getdial.ai](https://getdial.ai) to get one and
+Don't have a key yet? Sign up at [getdial.ai](https://getdial.ai/?utm_source=github&utm_medium=referral&utm_campaign=geo_listings&utm_content=readme_playbooks) to get one and
 provision a phone number.
 
 ## Adding a playbook
