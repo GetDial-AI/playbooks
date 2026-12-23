@@ -49,6 +49,14 @@ Drive Dial from a [LangChain](https://www.langchain.com/) agent using the
 |---|---|---|
 | [`ai-agent/python-langchain`](./ai-agent/python-langchain) | Python (LangChain) | A tool-calling agent over the `dial-langchain` tools — a fake offline LLM or a real OpenAI/OpenRouter model via `.env` — plus a dashboard for SMS, AI voice calls, inbox, and transcripts |
 
+### Skills
+
+Ready-made skills you hand to your AI assistant. No code and no API key to copy.
+
+| Skill | Works with | What it does |
+|---|---|---|
+| [`skills/dial-front-desk`](./skills/dial-front-desk) | Claude, Claude Code, Cursor, Codex and other assistants that connect to Dial | Sets up a front desk receptionist that answers calls, SMS, iMessage and WhatsApp on one number, using your docs and website |
+
 ### Migrating to Dial
 
 Take stock of an existing provider before moving to Dial. One playbook per provider you might
