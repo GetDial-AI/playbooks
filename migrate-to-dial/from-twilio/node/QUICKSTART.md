@@ -1,20 +1,22 @@
 # Twilio inventory — quickstart
 
-A read-only script that reads your Twilio account and writes two files describing what's on
-it. It only ever reads: every request is a `GET`, and it has no dependencies to install.
+A read-only script that reads your Twilio account and writes one spreadsheet describing what's
+on it. It only ever reads: every request is a `GET`, and it has no dependencies to install.
 
-Takes about a minute.
+Takes about a minute, or longer if you have many subaccounts.
 
-## 1. Get your Twilio credentials
+## 1. Find your Twilio credentials
 
-In the [Twilio Console](https://console.twilio.com):
+On the [Twilio Console](https://console.twilio.com) dashboard, under **Account Info**:
 
-- **Account SID** — on the dashboard, starts with `AC`.
-- **API Key** — Account → *API keys & tokens* → **Create API key** (Standard). Copy the key
-  SID (`SK…`) and the secret. **The secret is shown once.**
+- **Account SID**, which starts with `AC`
+- **Auth Token**
 
-An API key is preferred over your auth token because you can delete it afterwards without
-rotating your account.
+The auth token can do anything in your account, so don't send it to anyone, including us. The script runs on
+your computer, uses the token only to read from Twilio, and doesn't save it.
+
+If you have more than one separate Twilio account, run the script once for each, and use `--out` to give
+each run its own file name. Subaccounts are included automatically.
 
 ## 2. Download the script
 
@@ -23,21 +25,7 @@ git clone https://github.com/GetDial-AI/playbooks
 cd playbooks/migrate-to-dial/from-twilio/node
 ```
 
-## 3. Add your credentials
-
-```bash
-cp .env.example .env
-```
-
-Open `.env` and fill in the three values:
-
-```
-TWILIO_ACCOUNT_SID=AC...
-TWILIO_API_KEY=SK...
-TWILIO_API_SECRET=...
-```
-
-## 4. Run it
+## 3. Run it
 
 Requires [Node](https://nodejs.org) 18 or newer. There's nothing to install.
 
@@ -45,15 +33,19 @@ Requires [Node](https://nodejs.org) 18 or newer. There's nothing to install.
 node inventory.mjs
 ```
 
-You'll get a summary in the terminal and two files in the same folder:
+It asks for the Account SID and the auth token. The token stays hidden when you paste it.
 
-- `twilio-inventory.json`
-- `twilio-inventory.csv` — opens in Excel or Google Sheets
+You'll get a summary in the terminal and one file in the same folder, `twilio-inventory.csv`, which
+opens in Excel or Google Sheets.
 
-## 5. Send them back
+If the summary lists something under "Not read", that's fine: send the file anyway.
 
-Send both files to your Dial contact. They contain your real phone numbers and account
-identifiers, so treat them like any other export from your Twilio console.
+## 4. Send it back
+
+Send the file privately to your Dial contact. It contains your phone numbers and account identifiers and, if
+you registered for 10DLC, your business details as submitted to Twilio: legal name, tax ID, address and
+contact people. We need those to register your business on Dial. It doesn't contain
+messages, recordings or your credentials.
 
 ---
 
