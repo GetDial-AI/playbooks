@@ -8,9 +8,9 @@ Prices are from getdial.ai/pricing.md, read December 2026. Read the page again b
 |---|---|---|---|---|---|
 | **Full package** (All channels) | yes | yes | yes | yes | $300 |
 | Local + iMessage | yes | yes | yes | no | $250 ($35 + $215) |
-| Virtual | yes | after registration | no | no | $3 |
+| Virtual | yes | after registration | no | no | $1.50 |
 
-Usage comes on top: calls are $0.22 a minute with Dial's AI voice.
+Usage comes on top: calls are $0.13 a minute with Dial's AI voice.
 
 - **Full package**: the owner can buy it alone, no approval needed. On https://getdial.ai/dashboard/numbers they press Add number and switch on both iMessage and WhatsApp. The form shows the total before they pay. SMS and iMessage work right away, calls take a few minutes, and WhatsApp registers in the background.
 - **Adding WhatsApp later**: on the same page, open the number's three-dot menu and press Add WhatsApp. It works on Local numbers, with or without iMessage, not on Virtual ones. With iMessage already on, it brings the total to the full package price.
